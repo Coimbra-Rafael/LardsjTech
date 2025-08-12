@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LardsjTech.Api", "src\LardsjTech.Api\LardsjTech.Api.csproj", "{901321ED-E755-4A29-A636-46B5A51F9A2B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lardsjtech.Mediator", "src\Lardsjtech.Mediator\Lardsjtech.Mediator.csproj", "{49138F30-1B47-4D1A-B25C-1B9125A467A0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{901321ED-E755-4A29-A636-46B5A51F9A2B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{901321ED-E755-4A29-A636-46B5A51F9A2B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{901321ED-E755-4A29-A636-46B5A51F9A2B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{901321ED-E755-4A29-A636-46B5A51F9A2B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{49138F30-1B47-4D1A-B25C-1B9125A467A0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{49138F30-1B47-4D1A-B25C-1B9125A467A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{49138F30-1B47-4D1A-B25C-1B9125A467A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{49138F30-1B47-4D1A-B25C-1B9125A467A0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{901321ED-E755-4A29-A636-46B5A51F9A2B} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{49138F30-1B47-4D1A-B25C-1B9125A467A0} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {313B30F6-F73C-414D-B58C-19EDD8B3D6AC}
+	EndGlobalSection
+EndGlobal
